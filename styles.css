@@ -691,3 +691,22 @@ main > .brand-section:first-child { border-bottom: 0; box-shadow: none; }
   .share-modal { z-index: 95; }
   .reveal { transform: none; }
 }
+
+/* dois links no mesmo cartão (Geralt) */
+.project-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+@media (max-width: 680px) { .project-links { justify-content: flex-start; } }
+.msg .chat-link { display: inline-block; margin-top: 8px; color: #29d7ff; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.msg .chat-link:focus-visible { outline: 2px solid #29d7ff; outline-offset: 2px; }
+
+/* ===== desempenho do fundo (15/12) =====
+   grade: anda por transform (não redesenha) e um quadrado inteiro por volta (sem salto ao reiniciar);
+   scan e halo sem mistura de cores, que obrigava o navegador a recompor a página toda. */
+.bg-grid { animation: none; background-image: none; overflow: hidden; }
+.bg-grid::before { content: ""; position: absolute; inset: -46px;
+  background-image: linear-gradient(rgba(90,150,255,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(90,150,255,.10) 1px, transparent 1px);
+  background-size: 46px 46px; animation: gridMove 30s linear infinite; will-change: transform; }
+@keyframes gridMove { to { transform: translate3d(46px, 46px, 0); } }
+.bg-scan { mix-blend-mode: normal; opacity: .18; }
+.cursor-halo { mix-blend-mode: normal; will-change: transform; }
+@media (max-width: 680px) { .bg-grid::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .bg-grid::before { animation: none; } }

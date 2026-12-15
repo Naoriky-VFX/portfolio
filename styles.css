@@ -710,3 +710,22 @@ main > .brand-section:first-child { border-bottom: 0; box-shadow: none; }
 .cursor-halo { mix-blend-mode: normal; will-change: transform; }
 @media (max-width: 680px) { .bg-grid::before { animation: none; } }
 @media (prefers-reduced-motion: reduce) { .bg-grid::before { animation: none; } }
+
+/* ===== lista de funcionalidades nos cartões de projeto ===== */
+.project-feats { position: relative; z-index: 1; width: 100%; padding-bottom: 26px; }
+.project-feats strong { display: block; margin-bottom: 14px; color: var(--accent); font: 600 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.project-feats ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.project-feats li { position: relative; padding-left: 16px; color: #c9dcf5; font-size: 13.5px; line-height: 1.45; }
+.project-feats li::before { content: ""; position: absolute; left: 0; top: .58em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.project-card-featured .project-feats ul { grid-template-columns: 1fr 1fr; gap: 10px 26px; }
+.project-card-featured .project-feats li { font-size: 14.5px; }
+@media (max-width: 900px) { .project-card-featured .project-feats ul { grid-template-columns: 1fr; } }
+@media (max-width: 680px) { .project-feats li { font-size: 12.5px; } }
+
+/* ===== site mais leve (15/12) =====
+   sem desfoque de vidro sobre o fundo animado (era refeito a cada quadro), brilhos parados sem blur,
+   título sem degradê animado. */
+.site-header.is-scrolled { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(6, 12, 22, .94); }
+.share-btn { backdrop-filter: none; -webkit-backdrop-filter: none; }
+.bg-glow { filter: none; animation: none; will-change: auto; }
+.brand-name { animation: none; }

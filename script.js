@@ -146,7 +146,7 @@ document.querySelectorAll('[data-year]').forEach((node) => {
     w = canvas.clientWidth; h = canvas.clientHeight;
     canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const count = isMobile ? 22 : Math.min(70, Math.round((w * h) / 24000));
+    const count = isMobile ? 22 : Math.min(50, Math.round((w * h) / 30000));
     nodes = Array.from({ length: count }, () => ({
       x: Math.random() * w,
       y: Math.random() * h,

@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#07111f" />
-    <meta name="description" content="Portfólio de Evandro Tavares: 14 anos de desenvolvimento Full Stack (Java, PHP, Python, Node, SQL) e engenharia de IA. Agentes, bots com painel, dashboards, SaaS e automações em produção." />
+    <meta name="description" content="Portfólio de Evandro Tavares: 14 anos de desenvolvimento Full Stack (Java, PHP, Python, Node, SQL) e engenharia de IA. Agentes, bots com painel, IA local (LLMs e SLMs), automação com n8n, dashboards e SaaS em produção." />
     <meta property="og:title" content="Evandro Tavares | Full Stack & IA" />
     <meta property="og:description" content="14 anos de código. Hoje: agentes de IA, bots com painel, dashboards e SaaS rodando em produção." />
     <meta property="og:type" content="website" />
@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=12" />
+    <link rel="stylesheet" href="styles.css?v=13" />
   </head>
   <body>
     <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
@@ -44,6 +44,7 @@
           <span>Menu</span><i></i>
         </button>
         <nav class="site-nav" id="site-nav" data-nav aria-label="Navegação principal">
+          <a href="#destaques">Destaques</a>
           <a href="#carreira">Carreira</a>
           <a href="#capacidades">Capacidades</a>
           <a href="#projetos">Projetos</a>
@@ -123,13 +124,38 @@
           </div>
           <div class="mq-row">
             <div class="mq-track mq-track-rev">
-              <span>Agentes de IA</span><b>&#9670;</b><span>Claude Code</span><b>&#9670;</b><span>Codex</span><b>&#9670;</b><span>Antigravity</span><b>&#9670;</b><span>APIs</span><b>&#9670;</b><span>IA local</span><b>&#9670;</b><span>Automação de bots</span><b>&#9670;</b><span>WhatsApp</span><b>&#9670;</b><span>Dashboards</span><b>&#9670;</b><span>SaaS</span><b>&#9670;</b><span>Painéis administrativos</span><b>&#9670;</b><span>Metodologia BSPA</span><b>&#9670;</b>
-              <span>Agentes de IA</span><b>&#9670;</b><span>Claude Code</span><b>&#9670;</b><span>Codex</span><b>&#9670;</b><span>Antigravity</span><b>&#9670;</b><span>APIs</span><b>&#9670;</b><span>IA local</span><b>&#9670;</b><span>Automação de bots</span><b>&#9670;</b><span>WhatsApp</span><b>&#9670;</b><span>Dashboards</span><b>&#9670;</b><span>SaaS</span><b>&#9670;</b><span>Painéis administrativos</span><b>&#9670;</b><span>Metodologia BSPA</span><b>&#9670;</b>
+              <span>Agentes de IA</span><b>&#9670;</b><span>Claude Code</span><b>&#9670;</b><span>Codex</span><b>&#9670;</b><span>Antigravity</span><b>&#9670;</b><span>APIs</span><b>&#9670;</b><span>IA local</span><b>&#9670;</b><span>LLMs e SLMs</span><b>&#9670;</b><span>Ollama</span><b>&#9670;</b><span>ComfyUI</span><b>&#9670;</b><span>n8n</span><b>&#9670;</b><span>Automação de bots</span><b>&#9670;</b><span>WhatsApp</span><b>&#9670;</b><span>Dashboards</span><b>&#9670;</b><span>SaaS</span><b>&#9670;</b><span>Painéis administrativos</span><b>&#9670;</b><span>Metodologia BSPA</span><b>&#9670;</b>
+              <span>Agentes de IA</span><b>&#9670;</b><span>Claude Code</span><b>&#9670;</b><span>Codex</span><b>&#9670;</b><span>Antigravity</span><b>&#9670;</b><span>APIs</span><b>&#9670;</b><span>IA local</span><b>&#9670;</b><span>LLMs e SLMs</span><b>&#9670;</b><span>Ollama</span><b>&#9670;</b><span>ComfyUI</span><b>&#9670;</b><span>n8n</span><b>&#9670;</b><span>Automação de bots</span><b>&#9670;</b><span>WhatsApp</span><b>&#9670;</b><span>Dashboards</span><b>&#9670;</b><span>SaaS</span><b>&#9670;</b><span>Painéis administrativos</span><b>&#9670;</b><span>Metodologia BSPA</span><b>&#9670;</b>
             </div>
           </div>
         </section>
 
         
+
+        <section class="highlights section-pad" id="destaques" aria-labelledby="highlights-title">
+          <div class="section-label reveal"><span>Destaques</span><span>Criações próprias</span></div>
+          <h2 id="highlights-title" class="highlights-title reveal">Duas criações minhas que estão <em>no GitHub para qualquer um usar.</em></h2>
+          <div class="highlight-grid">
+            <article class="highlight-card highlight-card-main reveal">
+              <a class="highlight-img" href="https://github.com/Naoriky-VFX/BSPA" target="_blank" rel="noreferrer"><img src="assets/destaque-bspa.jpg" alt="BSPA 08: o Claude com Opus lidera três equipes de IA, Claude, Codex e Antigravity" loading="lazy" /></a>
+              <div class="highlight-body">
+                <span class="highlight-tag">Metodologia &middot; inglês e português</span>
+                <h3>Família BSPA</h3>
+                <p>Metodologia que criei para construir software com agentes de IA. Vai de um agente sozinho até três IAs diferentes trabalhando juntas: o Claude lidera e o Codex e o Antigravity comandam as próprias equipes. São oito métodos para 40 tipos de projeto, com seletor visual, ferramenta de terminal e manual em PDF.</p>
+                <div class="highlight-links"><a class="button button-lime" href="https://github.com/Naoriky-VFX/BSPA" target="_blank" rel="noreferrer">Ver o BSPA no GitHub <span>&#8599;</span></a></div>
+              </div>
+            </article>
+            <article class="highlight-card reveal">
+              <a class="highlight-img" href="https://github.com/Naoriky-VFX/NAORIKY-SELENE" target="_blank" rel="noreferrer"><img src="assets/destaque-selene.jpg" alt="Como a SELENE funciona: lê o projeto, escreve o código e roda os testes" loading="lazy" /></a>
+              <div class="highlight-body">
+                <span class="highlight-tag">Agente de código &middot; VS Code</span>
+                <h3>Selene</h3>
+                <p>Agente de programação com IA no terminal e no VS Code. Lê o projeto, escreve o código e roda os testes. Publicado no Marketplace do VS Code como SELENE CODE.</p>
+                <div class="highlight-links"><a class="button button-lime" href="https://marketplace.visualstudio.com/items?itemName=naoriky.selene" target="_blank" rel="noreferrer">Instalar no VS Code <span>&#8599;</span></a><a class="text-link" href="https://github.com/Naoriky-VFX/NAORIKY-SELENE" target="_blank" rel="noreferrer">GitHub <span>&#8599;</span></a></div>
+              </div>
+            </article>
+          </div>
+        </section>
 
         <section class="career section-pad" id="carreira" aria-labelledby="career-title">
           <div class="section-label reveal"><span>02</span><span>Minha trajetória</span></div>
@@ -162,8 +188,10 @@
             <article class="capability-item reveal"><span class="capability-no">02</span><h3>Dashboards e SaaS</h3><p>Painéis administrativos, monitoramento ao vivo, relatórios e produtos com licença, assinatura e pagamento.</p><span class="capability-arrow">&#8599;</span></article>
             <article class="capability-item reveal"><span class="capability-no">03</span><h3>Orquestração de agentes</h3><p>Equipes de agentes de código (Claude Code, Codex, Antigravity e a Selene) guiadas pela metodologia BSPA, com IA na nuvem e local.</p><span class="capability-arrow">&#8599;</span></article>
             <article class="capability-item reveal"><span class="capability-no">04</span><h3>Full Stack de ponta a ponta</h3><p>Java, PHP, Python, Node.js e Kotlin; MySQL, SQL, PostgreSQL e SQLite; APIs, integrações e publicação em servidor.</p><span class="capability-arrow">&#8599;</span></article>
+            <article class="capability-item reveal"><span class="capability-no">05</span><h3>IA local: LLMs e SLMs</h3><p>Modelos rodando na própria máquina ou servidor, sem mandar dados para fora: Ollama com Qwen3 em GGUF quantizado, modelos pequenos (SLMs) para tarefas rápidas, voz com XTTS e geração de imagem e vídeo no ComfyUI.</p><span class="capability-arrow">&#8599;</span></article>
+            <article class="capability-item reveal"><span class="capability-no">06</span><h3>Automação com n8n</h3><p>Fluxos que ligam bots, banco de dados, planilhas e APIs: filas, avisos, rotinas agendadas e integrações, como no Assistente de Financiamento.</p><span class="capability-arrow">&#8599;</span></article>
           </div>
-          <div class="stack-row reveal"><span class="stack-label">TOOLKIT</span><span>Java</span><span>PHP</span><span>Python</span><span>Node.js</span><span>TypeScript</span><span>Kotlin</span><span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Next.js</span><span>Docker</span><span>Agentes de IA</span><span>APIs</span></div>
+          <div class="stack-row reveal"><span class="stack-label">TOOLKIT</span><span>Java</span><span>PHP</span><span>Python</span><span>Node.js</span><span>TypeScript</span><span>Kotlin</span><span>MySQL</span><span>PostgreSQL</span><span>SQLite</span><span>Next.js</span><span>Docker</span><span>n8n</span><span>Ollama</span><span>ComfyUI</span><span>Hugging Face</span><span>Agentes de IA</span><span>APIs</span></div>
         </section>
 
         <section class="projects section-pad" id="projetos" aria-labelledby="projects-title">
@@ -245,10 +273,10 @@
             </article>
             <article class="project-card reveal">
               <div class="project-visual project-art">
-                <div class="project-feats"><strong>O que ele faz</strong><ul><li>Métodos 01 e 02: guiados, com o dono em cada etapa</li><li>Métodos 03 a 06: autônomos, até o fim sem interromper</li><li>Métodos 07 e 08: um agente lidera outros de outras empresas</li><li>Modo econômico com metas de consumo</li><li>Especificação antes do código</li><li>Pontos de retomada durante o trabalho</li><li>Auditoria obrigatória antes da entrega</li><li>Escolha automática de ferramentas por projeto</li></ul></div>
+                <div class="project-feats"><strong>O que ele faz</strong><ul><li>Métodos 01 e 02: guiados, com o dono em cada etapa</li><li>Métodos 03 a 06: autônomos, até o fim sem interromper</li><li>Métodos 07 e 08: Claude lidera Codex e Antigravity</li><li>40 tipos de projeto, em inglês e português</li><li>Modo econômico com metas de consumo</li><li>Especificação antes do código</li><li>Pontos de retomada durante o trabalho</li><li>Auditoria obrigatória antes da entrega</li><li>Escolha automática de ferramentas por projeto</li></ul></div>
                 <span class="project-overlay-label">METODOLOGIA / AGENTES DE IA</span>
               </div>
-              <div class="project-card-body"><div class="project-meta"><span>11 &middot; Família BSPA</span><span>Criação própria</span></div><h3>Família BSPA<br /><em>Metodologia própria para agentes de IA.</em></h3><p>Metodologia que criei para desenvolver software com equipes de agentes de IA. São oito métodos, escolhidos pelo tamanho e pelo risco do projeto, do trabalho guiado ao totalmente autônomo.</p><div class="project-bottom"><span>Agentes &#8599; Especificação &#8599; Auditoria</span></div></div>
+              <div class="project-card-body"><div class="project-meta"><span>11 &middot; Família BSPA</span><span>Criação própria</span></div><h3>Família BSPA<br /><em>Metodologia própria para agentes de IA.</em></h3><p>Metodologia que criei para desenvolver software com equipes de agentes de IA. São oito métodos, escolhidos pelo tamanho e pelo risco do projeto, do trabalho guiado ao totalmente autônomo.</p><div class="project-bottom"><span>Agentes &#8599; Especificação &#8599; Auditoria</span><span class="project-links"><a class="project-link" href="https://github.com/Naoriky-VFX/BSPA" target="_blank" rel="noreferrer">GitHub <b>&#8599;</b></a></span></div></div>
             </article>
           </div>
         </section>

@@ -28,6 +28,10 @@ Site estático, sem framework: HTML, CSS e JavaScript puro, publicado no GitHub 
 
 Para ver localmente, é só abrir o `index.html` no navegador.
 
+## Licença
+
+Uso livre para fins pessoais, de estudo e sem fins lucrativos, com crédito ao autor. **Uso comercial proibido** sem autorização por escrito. Licença [CC BY-NC 4.0](LICENSE).
+
 ## Contato
 
 [portfolio.programer.site](https://portfolio.programer.site) · [LinkedIn](https://www.linkedin.com/in/evandro-tavares-154679330/) · [GitHub](https://github.com/Naoriky-VFX)

@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=13" />
+    <link rel="stylesheet" href="styles.css?v=14" />
   </head>
   <body>
     <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
@@ -154,6 +154,24 @@
                 <div class="highlight-links"><a class="button button-lime" href="https://marketplace.visualstudio.com/items?itemName=naoriky.selene" target="_blank" rel="noreferrer">Instalar no VS Code <span>&#8599;</span></a><a class="text-link" href="https://github.com/Naoriky-VFX/NAORIKY-SELENE" target="_blank" rel="noreferrer">GitHub <span>&#8599;</span></a></div>
               </div>
             </article>
+          </div>
+          <div class="live-demo reveal" id="ao-vivo">
+            <h3 class="live-title">Veja um agente meu trabalhando</h3>
+            <p class="live-lede">O Geralt é o meu agente de IA para grupos de WhatsApp. Cada mensagem passa por uma equipe de 15 robôs, cada um com uma função: um percebe a mensagem, outro interpreta, outro decide se vale responder, outro busca na memória, outro pesquisa, juízes conferem e outro escreve e fala a resposta. As páginas dos robôs e do cérebro mostram esse trabalho ao vivo, sem expor nenhuma conversa.</p>
+            <div class="live-grid">
+              <figure class="live-card">
+                <video src="assets/videos/geralt-robos.mp4" poster="assets/videos/geralt-robos.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robôs do Geralt trabalhando no escritório"></video>
+                <figcaption><b>Os robôs</b><span>Cada robô é uma etapa do agente e se move pelo escritório quando a mensagem passa por ele.</span><a class="text-link" href="https://geralt.programer.site/robos" target="_blank" rel="noreferrer">Abrir ao vivo <span>&#8599;</span></a></figcaption>
+              </figure>
+              <figure class="live-card">
+                <video src="assets/videos/geralt-cerebro.mp4" poster="assets/videos/geralt-cerebro.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Cérebro 3D do Geralt girando"></video>
+                <figcaption><b>O cérebro</b><span>A rede neural em 3D: cada ponto acende quando a camada dele trabalha, como entender, lembrar, pesquisar, julgar e falar.</span><a class="text-link" href="https://geralt.programer.site/cerebro" target="_blank" rel="noreferrer">Abrir ao vivo <span>&#8599;</span></a></figcaption>
+              </figure>
+              <figure class="live-card">
+                <video src="assets/videos/luna-demo.mp4" poster="assets/videos/luna-demo.jpg" muted loop playsinline controls preload="none" aria-label="Demonstração da atendente Luna"></video>
+                <figcaption><b>Atendimento completo</b><span>Demonstração ilustrativa de um bot de clínica com o mesmo motor: voz, PDF, imagem, memória, agenda e Pix, com painel para o dono.</span></figcaption>
+              </figure>
+            </div>
           </div>
         </section>
 
@@ -334,6 +352,6 @@
         <p class="share-toast-inline" id="share-feedback" aria-live="polite"></p>
       </div>
     </div>
-    <script src="script.js?v=17"></script>
+    <script src="script.js?v=18"></script>
   </body>
 </html>

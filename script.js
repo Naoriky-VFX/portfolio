@@ -567,3 +567,8 @@ document.querySelectorAll('[data-year]').forEach((node) => {
     });
   });
 })();
+
+// Vídeos do "ao vivo": respeita quem pediu menos movimento
+if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.live-card video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', ''); });
+}

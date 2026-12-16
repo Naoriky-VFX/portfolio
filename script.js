@@ -297,7 +297,7 @@ document.querySelectorAll('[data-year]').forEach((node) => {
   });
 })();
 
-// ===== mini chat da Tifa (demo) =====
+// ===== mini chat da Tifa =====
 (() => {
   const form = document.getElementById('chat-form');
   const input = document.getElementById('chat-input');
@@ -307,83 +307,177 @@ document.querySelectorAll('[data-year]').forEach((node) => {
 
   const LINKEDIN = 'https://www.linkedin.com/in/evandro-tavares-154679330/';
 
+const GH = 'https://github.com/Naoriky-VFX';
+  const BSPA = 'https://github.com/Naoriky-VFX/BSPA';
+  const SELENE_MK = 'https://marketplace.visualstudio.com/items?itemName=naoriky.selene';
+  const CEREBRO = 'https://geralt.programer.site/cerebro';
+  const ROBOS = 'https://geralt.programer.site/robos';
+
   // Cada assunto: palavras que contam ponto, a resposta, as próximas sugestões e (opcional) um link.
   const topics = {
     saudacao: {
-      k: ['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'eai', 'e ai', 'opa', 'salve', 'hey'],
-      r: 'Oi! Sou a Tifa 😊 Posso te mostrar o que o Evandro constrói: agentes de IA, bots com painel, dashboards, SaaS e sites. Por onde quer começar?',
-      s: ['Bot de WhatsApp', 'O que é o Geralt?', 'Experiência']
+      k: ['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'eai', 'e ai', 'opa', 'salve', 'hey', 'tudo bem'],
+      r: 'Oi! Sou a Tifa 😊 Conheço os projetos do Evandro de perto: o Geralt com os robôs e o cérebro, a metodologia BSPA, a Selene, os bots de WhatsApp e os painéis. Por onde quer começar?',
+      s: ['O que é o Geralt?', 'O que é a BSPA?', 'O que é a Selene?']
+    },
+    projetos: {
+      k: ['exemplo', 'exemplos', 'case', 'cases', 'ja fez', 'já fez', 'portfolio', 'projetos', 'projeto', 'trabalhos', 'o que ele fez', 'o que voce faz', 'o que você faz'],
+      r: 'Os principais: o Geralt, agente de IA para grupos com robôs e cérebro ao vivo; a BSPA, metodologia para equipes de agentes de IA; a Selene, agente de programação no VS Code; o atendente de UBS ligado ao e-SUS; o assistente de financiamento imobiliário; a Tifa (eu!); e o Horadrins, site de builds de Diablo 4 que se atualiza sozinho.',
+      s: ['O que é o Geralt?', 'O que é a BSPA?', 'O que é a Selene?']
+    },
+    geralt: {
+      k: ['geralt', 'rede neural', 'rna', 'neural', 'agente de grupo', 'como funciona o geralt'],
+      r: 'O Geralt é o projeto mais pesado do Evandro: um agente de IA que conversa em grupos de WhatsApp como uma pessoa da turma. Ele decide sozinho quando entrar na conversa, lembra de cada pessoa, pesquisa na internet com a data certa, ouve e responde por áudio e lê imagem, vídeo e documento. Cada mensagem passa por uma equipe de 15 robôs, e dá para ver tudo isso ao vivo.',
+      s: ['Como funcionam os robôs?', 'Como funciona o cérebro?', 'Quanto código tem?'],
+      link: { t: 'Ver o Geralt trabalhando', u: '#ao-vivo' }
+    },
+    robos: {
+      k: ['robo', 'robô', 'robos', 'robôs', 'robozinho', 'robozinhos', 'escritorio', 'escritório', 'como funcionam os robos', 'ver os robos'],
+      r: 'Cada robô é uma etapa do pensamento do Geralt, e eles trabalham em sequência a cada mensagem. A Percepção recebe a mensagem e a Interpretação entende o que foi dito. Juízes decidem se vale responder e conferem o clima. A Memória lembra de cada pessoa e a Pesquisa busca o que falta. A Geração escreve, um Revisor confere e a Fala responde em texto ou voz. À noite, um robô de Reflexão revisa o dia e aprende. No escritório você vê quem está trabalhando, quem está de folga e até os robôs jogando entre uma mensagem e outra.',
+      s: ['Como funciona o cérebro?', 'Mostra algum dado de conversa?', 'O que é o Geralt?'],
+      link: { t: 'Abrir os robôs ao vivo', u: ROBOS }
+    },
+    cerebro: {
+      k: ['cerebro', 'cérebro', 'ilustracao', 'ilustração', '3d', 'camadas', 'como funciona o cerebro', 'ver o cerebro'],
+      r: 'O cérebro é o mapa neural do Geralt em 3D. Cada ponto numerado é uma camada do agente: entrada de áudio, compreensão, memória, pesquisa, juiz, geração de linguagem, voz, agenda e outras. Quando uma camada trabalha, o ponto dela acende e as ligações mostram o caminho que a mensagem fez. Dá para girar, aproximar e ver em tela cheia, e a legenda ao lado diz o que cada número faz.',
+      s: ['Como funcionam os robôs?', 'Mostra algum dado de conversa?', 'O que é a BSPA?'],
+      link: { t: 'Abrir o cérebro ao vivo', u: CEREBRO }
+    },
+    privacidade: {
+      k: ['privacidade', 'dados', 'conversa', 'seguro', 'seguranca', 'segurança', 'lgpd', 'expor', 'mostra algum dado'],
+      r: 'Não. As páginas públicas dos robôs e do cérebro mostram só contagens e o tipo de cada evento (recebeu, respondeu, pesquisou). Nunca aparece texto de conversa, nome, número ou grupo. O painel completo fica fechado, só para o dono.',
+      s: ['Como funciona o cérebro?', 'Tem painel?', 'Contato']
+    },
+    tamanho: {
+      k: ['quanto codigo', 'quanto código', 'linhas', 'tamanho', 'modulos', 'módulos', 'testes'],
+      r: 'O Geralt tem cerca de 150 mil linhas, 154 módulos e mais de 180 testes automáticos. Ainda tem um agente fiscal que acompanha o Geralt ao vivo, encontra falhas e sugere a correção.',
+      s: ['Como funcionam os robôs?', 'O que é a BSPA?', 'Contato']
+    },
+    bspa: {
+      k: ['bspa', 'familia bspa', 'família bspa', 'metodologia', 'metodo', 'método', 'como trabalha', 'processo'],
+      r: 'A Família BSPA é a metodologia que o Evandro criou para construir software com agentes de IA. São oito métodos: do agente sozinho, para trabalhos pequenos, até três IAs diferentes trabalhando juntas. Você escolhe o tipo de projeto (são 40) e o tamanho, e ela indica o método. Sempre tem especificação antes do código, testes obrigatórios e revisão final antes da entrega. É código aberto, em português e inglês.',
+      s: ['Como é o método 08?', 'Guiado ou autônomo?', 'Tem ferramenta?'],
+      link: { t: 'Ver a BSPA no GitHub', u: BSPA }
+    },
+    bspa08: {
+      k: ['08', 'metodo 08', 'método 08', 'tres equipes', 'três equipes', 'codex', 'antigravity', 'multi ia', 'varias ias', 'várias ias'],
+      r: 'No método 08, o Claude Code com Opus é o líder: divide o projeto e entrega cada parte a uma equipe. São três equipes, Claude, Codex e Antigravity, e cada coordenador abre até dois subagentes. Cada equipe testa a própria parte, o Claude junta tudo e roda o teste de integração. No fim o Opus faz a revisão do projeto inteiro antes de entregar.',
+      s: ['Guiado ou autônomo?', 'Tem ferramenta?', 'O que é a Selene?'],
+      link: { t: 'Ver a BSPA no GitHub', u: BSPA }
+    },
+    categorias: {
+      k: ['guiado', 'autonomo', 'autônomo', 'economia', 'categoria', 'categorias', 'cota', 'guiado ou autonomo'],
+      r: 'Cada método roda em quatro jeitos. No Guiado, você aprova o plano antes. No Guiado Economia é igual, gastando menos cota. No Autônomo, você descreve o objetivo e volta com o projeto pronto. O Autônomo Economia usa menos agentes ao mesmo tempo. Nos autônomos, a IA não para para pedir chave de API: deixa um lugar marcado, testa com simulação e no fim entrega a lista do que falta.',
+      s: ['Como é o método 08?', 'Tem ferramenta?', 'Contato']
+    },
+    bspaferramenta: {
+      k: ['ferramenta', 'terminal', 'bspa py', 'seletor', 'manual', 'pdf do bspa', 'tem ferramenta'],
+      r: 'Tem. A BSPA vem com um seletor visual: você escolhe o tipo e o tamanho do projeto e ele indica o método. Tem também uma ferramenta de terminal em Python que sugere o método, confere o checkpoint de projetos longos, resume logs escondendo senhas e testa se o Codex e o Antigravity estão respondendo. E um manual em PDF.',
+      s: ['Como é o método 08?', 'O que é a Selene?', 'Contato'],
+      link: { t: 'Baixar no GitHub', u: BSPA }
+    },
+    selene: {
+      k: ['selene', 'selene code', 'vs code', 'vscode', 'extensao', 'extensão', 'agente de codigo', 'agente de código', 'marketplace'],
+      r: 'A Selene é um agente de programação com IA que roda no terminal e dentro do VS Code. Você pede em português; ela lê o projeto, planeja, escreve o código e roda os comandos e testes, sempre pedindo permissão antes. Tem dois modos: build, que faz o trabalho completo, e plan, que só analisa e planeja sem mexer em nada. Está publicada no Marketplace do VS Code como SELENE CODE.',
+      s: ['Como instalo a Selene?', 'O que é a BSPA?', 'Contato'],
+      link: { t: 'Instalar no VS Code', u: SELENE_MK }
+    },
+    seleneinstalar: {
+      k: ['instalar', 'instalo', 'baixar', 'download', 'como instalo', 'como uso'],
+      r: 'No VS Code, procure SELENE CODE na aba de extensões e clique em instalar. A extensão abre a Selene num painel do editor, já ligada ao projeto aberto. No terminal, o comando é sel. Tem versão para Windows, Linux e Docker.',
+      s: ['O que é a Selene?', 'O que é a BSPA?', 'Contato'],
+      link: { t: 'Página da Selene no Marketplace', u: SELENE_MK }
+    },
+    tifa: {
+      k: ['tifa', 'quem e voce', 'quem é você', 'memoria viva', 'memória viva'],
+      r: 'Eu sou a Tifa! No projeto de verdade, sou um agente de conversa para grupos que aprende sozinho sobre as pessoas: guardo o que descubro num grafo de fatos, calculo quando vale comentar uma notícia ou puxar assunto e falo por voz. Sou a evolução direta do Geralt. Aqui no portfólio, eu respondo sobre os projetos do Evandro.',
+      s: ['O que é o Geralt?', 'Projetos', 'Contato']
     },
     bot: {
       k: ['bot', 'whatsapp', 'zap', 'atendimento', 'atendente', 'chatbot', 'telegram', 'discord', 'cliente'],
-      r: 'Bot de WhatsApp é a especialidade da casa. Não é bot de menu engessado: é um agente de IA que entende texto livre, lê documento, foto e áudio, consulta o teu sistema e passa para uma pessoa quando precisa. E sempre vem com painel para você acompanhar as conversas e mudar as respostas sem programador.',
-      s: ['Exemplos reais', 'Tem painel?', 'Prazo']
+      r: 'Bot de WhatsApp é a especialidade da casa. Não é bot de menu engessado: é um agente autônomo que entende texto livre, ouve e responde por voz, lê PDF e imagem, lembra de cada cliente, marca na agenda e vai até a cobrança e a confirmação do pagamento. Sempre com painel para o dono acompanhar e mudar as respostas sem programador.',
+      s: ['Ver demonstração', 'Saúde / UBS', 'Financiamento']
     },
-    exemplos: {
-      k: ['exemplo', 'exemplos', 'case', 'cases', 'cliente real', 'ja fez', 'já fez', 'portfolio', 'projetos', 'projeto'],
-      r: 'Alguns no ar ou em construção: um atendente de UBS integrado ao e-SUS (o paciente marca pelo WhatsApp e a equipe confirma no painel), um assistente de financiamento imobiliário que vai da pré-análise de crédito até o cartório, e o Geralt, um agente com rede neural que dá para ver funcionando.',
-      s: ['O que é o Geralt?', 'Financiamento', 'Saúde / UBS']
+    demo: {
+      k: ['demonstracao', 'demonstração', 'video', 'vídeo', 'luna', 'ver funcionando', 'ao vivo', 'ver demonstracao'],
+      r: 'Aqui mesmo na página, na seção de destaques, tem três vídeos: os robôs do Geralt trabalhando, o cérebro girando e a Luna, uma atendente de clínica que responde por voz, lê exame em PDF, entende a foto de um pedido médico, marca dois horários e confirma o Pix. A Luna é uma demonstração ilustrativa, mas usa o mesmo motor dos bots reais.',
+      s: ['Como funcionam os robôs?', 'Bot de WhatsApp', 'Contato'],
+      link: { t: 'Ir para os vídeos', u: '#ao-vivo' }
     },
-    geralt: {
-      k: ['geralt', 'rede neural', 'rna', 'cerebro', 'cérebro', 'robo', 'robô', 'robos', 'nos', 'nós', 'neural'],
-      r: 'O Geralt é o projeto mais pesado do Evandro: um agente que conversa em grupos como uma pessoa, decide sozinho quando falar, lembra de cada um, pesquisa, manda áudio e lê imagem. Cada etapa do pensamento dele é um nó de uma rede neural que acende ao vivo. São mais de 150 mil linhas e um painel completo de monitoramento.',
-      s: ['Ver o cérebro', 'Ver os robôs', 'Tem painel?'],
-      link: { t: 'Abrir o cérebro do Geralt', u: 'https://geralt.programer.site/cerebro' }
-    },
-    cerebro: {
-      k: ['ver o cerebro', 'ver o cérebro'],
-      r: 'Lá você vê as camadas do pensamento dele acendendo uma a uma a cada mensagem, com dados reais e anônimos.',
-      s: ['Ver os robôs', 'Experiência'],
-      link: { t: 'geralt.programer.site/cerebro', u: 'https://geralt.programer.site/cerebro' }
-    },
-    robos: {
-      k: ['ver os robos', 'ver os robôs'],
-      r: 'Nessa visão cada parte do cérebro é um robozinho: quando uma mensagem chega, eles trabalham em sequência até a resposta sair.',
-      s: ['Ver o cérebro', 'Contato'],
-      link: { t: 'geralt.programer.site/robos', u: 'https://geralt.programer.site/robos' }
+    voz: {
+      k: ['voz', 'audio', 'áudio', 'fala', 'falar por voz', 'xtts', 'transcricao', 'transcrição'],
+      r: 'Os bots ouvem áudio, transcrevem e entendem, e podem responder em áudio com voz própria. A voz pode ser gerada até no próprio servidor (XTTS), sem depender de serviço pago de fora.',
+      s: ['IA local', 'Bot de WhatsApp', 'Contato']
     },
     financiamento: {
       k: ['financiamento', 'credito', 'crédito', 'banco', 'imovel', 'imóvel', 'correspondente', 'emprestimo', 'empréstimo'],
-      r: 'Para crédito, o Evandro montou um assistente de correspondente bancário: atende cliente e corretor, faz a pré-análise, junta os documentos, envia aos bancos e acompanha até o contrato. As regras de cada banco têm versão e validade, para nunca passar número velho ao cliente.',
-      s: ['Tem painel?', 'Prazo', 'Contato']
+      r: 'Para crédito, o Evandro montou um assistente de correspondente bancário: atende cliente e corretor, faz a pré-análise pelas regras de cada banco, junta os documentos, envia aos bancos e acompanha até o contrato e o cartório. As regras de cada banco têm versão e validade, para nunca passar número velho ao cliente. Os indicadores ficam no Power BI.',
+      s: ['Análise de dados', 'Tem painel?', 'Contato']
     },
     saude: {
       k: ['saude', 'saúde', 'ubs', 'sus', 'e-sus', 'esus', 'clinica', 'clínica', 'consulta', 'agenda', 'exame', 'medico', 'médico'],
-      r: 'Na saúde tem o atendente de UBS ligado ao e-SUS: confere o cadastro do paciente, mostra os horários que estão realmente livres, registra o pedido e encaminha exames em PDF ou foto para o profissional certo. A atendente confirma tudo num painel.',
-      s: ['Tem painel?', 'Prazo', 'Contato']
+      r: 'Na saúde tem o atendente de UBS ligado ao e-SUS APS: o paciente faz o cadastro, vê os horários que estão realmente livres e pede o agendamento pelo WhatsApp, e a equipe da UBS confirma tudo num painel próprio. O Evandro também já implantou e configurou o e-SUS numa UBS, então conhece o sistema por dentro.',
+      s: ['Ver demonstração', 'Tem painel?', 'Contato']
     },
     painel: {
       k: ['painel', 'dashboard', 'dashboards', 'admin', 'relatorio', 'relatório', 'metricas', 'métricas', 'monitoramento', 'saas'],
-      r: 'Todo projeto vem com painel: conversas ao vivo, relatórios, configurações e o que mais o negócio pedir. Também faço SaaS completo, com login, licença, assinatura e pagamento.',
-      s: ['Site', 'Prazo', 'Contato']
+      r: 'Todo projeto vem com painel: conversas ao vivo, relatórios, custos da IA, configurações, testes e backup, e o que mais o negócio pedir. Também faz SaaS completo, com login, licença, assinatura e pagamento.',
+      s: ['Análise de dados', 'Site', 'Contato']
+    },
+    dados: {
+      k: ['analise de dados', 'análise de dados', 'power bi', 'powerbi', 'bi', 'indicadores', 'analytics', 'kpi'],
+      r: 'Ele transforma os dados do banco em indicadores para quem decide: consultas em SQL e MongoDB, tratamento com Python e painéis no Power BI. No assistente de financiamento, por exemplo, os indicadores de cada etapa ficam no Power BI.',
+      s: ['Bancos de dados', 'Tem painel?', 'Contato']
+    },
+    bancos: {
+      k: ['banco de dados', 'bancos de dados', 'postgres', 'postgresql', 'mongodb', 'mongo', 'mysql', 'sql', 'sqlite'],
+      r: 'Trabalha com PostgreSQL, MySQL, SQLite e MongoDB, do desenho das tabelas às consultas e migrações. A escolha depende do projeto: PostgreSQL para sistemas com muitas regras, SQLite para coisas leves e MongoDB quando os dados mudam de formato.',
+      s: ['Análise de dados', 'Experiência', 'Contato']
+    },
+    ialocal: {
+      k: ['ia local', 'ollama', 'qwen', 'slm', 'llm local', 'comfyui', 'modelo local', 'sem nuvem', 'offline'],
+      r: 'Além da IA na nuvem (Claude, Gemini, OpenAI), o Evandro roda modelos na própria máquina ou servidor quando o dado não pode sair de casa: Ollama com Qwen3, modelos pequenos (SLMs) para tarefas rápidas, voz com XTTS e geração de imagem e vídeo no ComfyUI.',
+      s: ['Automação com n8n', 'Voz', 'Contato']
+    },
+    n8n: {
+      k: ['n8n', 'automacao', 'automação', 'automatizar', 'fluxo', 'fluxos', 'integracao', 'integração', 'webhook'],
+      r: 'Com o n8n ele liga bots, banco de dados, planilhas e APIs: filas, avisos, rotinas agendadas e integrações. Coisa que alguém fazia na mão todo dia vira um fluxo que roda sozinho.',
+      s: ['IA local', 'Bot de WhatsApp', 'Contato']
+    },
+    ia: {
+      k: ['ia', 'inteligencia', 'inteligência', 'agente', 'agentes', 'llm', 'rag', 'gpt', 'claude', 'gemini'],
+      r: 'O Evandro trabalha com IA na nuvem e com IA local, e coordena equipes de agentes de código com a metodologia dele, a BSPA. Nos bots, a IA tem memória, ferramentas, pesquisa com data e juízes que conferem a resposta antes de enviar.',
+      s: ['O que é a BSPA?', 'IA local', 'O que é o Geralt?']
+    },
+    horadrins: {
+      k: ['horadrins', 'horadrim', 'diablo', 'diablo 4', 'builds', 'jogo', 'game'],
+      r: 'O Horadrins é um site de builds de Diablo 4 que se atualiza sozinho: o Geralt pesquisa as novidades, monta as páginas e publica no GitHub, sem ninguém mexer. Também tem o Horadric Archive, uma calculadora de builds completa, em português e inglês.',
+      s: ['O que é o Geralt?', 'Projetos', 'Contato'],
+      link: { t: 'Ver no GitHub', u: GH }
     },
     site: {
       k: ['site', 'website', 'landing', 'pagina', 'página', 'loja', 'sistema web'],
-      r: 'Faço sites e sistemas web sob medida, do design à publicação: com login, banco de dados, painel e integrações. Esta página aqui, por exemplo, é dele.',
+      r: 'Faz sites e sistemas web sob medida, do design à publicação, com login, banco de dados, painel e integrações. Esta página aqui, por exemplo, é dele.',
       s: ['Tem painel?', 'Prazo', 'Contato']
     },
     app: {
       k: ['app', 'aplicativo', 'android', 'mobile', 'celular', 'windows', 'desktop'],
-      r: 'Faz sim: app Android nativo em Kotlin, programa para Windows e versão web, todos falando com o mesmo servidor. O AIO Downloader é assim: três apps, um servidor de licenças com loja e atualizações assinadas.',
+      r: 'Faz sim: app Android nativo em Kotlin, programa para Windows e versão web, todos falando com o mesmo servidor. O AIO Downloader é assim: três apps e um servidor de licenças com loja e atualizações assinadas.',
       s: ['Site', 'Prazo', 'Contato']
     },
-    ia: {
-      k: ['ia', 'inteligencia', 'inteligência', 'agente', 'agentes', 'llm', 'rag', 'gpt', 'claude', 'gemini', 'ia local', 'automacao', 'automação', 'automatizar'],
-      r: 'O Evandro trabalha com IA na nuvem (Claude, Gemini, OpenAI) e com IA rodando no próprio servidor, quando o dado não pode sair de casa. Também coordena equipes de agentes de código com uma metodologia própria, a BSPA.',
-      s: ['O que é a BSPA?', 'O que é o Geralt?', 'Contato']
-    },
-    bspa: {
-      k: ['bspa', 'metodologia', 'metodo', 'método', 'processo', 'como trabalha'],
-      r: 'A BSPA é a metodologia criada pelo Evandro para trabalhar com agentes de IA: oito métodos, dos guiados aos 100% autônomos, que vão até o fim sem interromper ninguém, mais modos em que um agente lidera outros de empresas diferentes. Sempre com especificação antes do código e auditoria antes da entrega.',
-      s: ['Prazo', 'Experiência', 'Contato']
+    github: {
+      k: ['github', 'codigo aberto', 'código aberto', 'open source', 'repositorio', 'repositório'],
+      r: 'No GitHub estão a BSPA, a Selene, o Horadrins e o portfólio, todos abertos. Os bots de clientes ficam com o código privado.',
+      s: ['O que é a BSPA?', 'O que é a Selene?', 'Contato'],
+      link: { t: 'Abrir o GitHub do Evandro', u: GH }
     },
     experiencia: {
-      k: ['experiencia', 'experiência', 'anos', 'senior', 'sênior', 'quem e', 'quem é', 'evandro', 'curriculo', 'currículo', 'java', 'php', 'linguagem', 'linguagens', 'stack'],
-      r: 'São mais de 20 anos de desenvolvimento. Começou com Java em servidores de jogo online (L2J), passou por toda a família PHP, MySQL, SQL e front-end, e hoje trabalha com Python, Node, Kotlin e IA aplicada. É full stack de ponta a ponta.',
-      s: ['Exemplos reais', 'O que é a BSPA?', 'Contato']
+      k: ['experiencia', 'experiência', 'anos', 'senior', 'sênior', 'quem e', 'quem é', 'evandro', 'curriculo', 'currículo', 'java', 'php', 'linguagem', 'linguagens', 'stack', 'carreira'],
+      r: 'São mais de 20 anos programando. Começou por volta de 2004 com Java em servidores de jogo (L2J), sites e fóruns, com JavaScript, HTML, CSS e XML. Em 2017 abriu a NET&TEC e passou a fazer sistemas web completos. Desde 2023 trabalha com IA: agentes, bots autônomos e automação. Hoje usa principalmente Python, Node.js e TypeScript.',
+      s: ['Projetos', 'O que é a BSPA?', 'Contato']
     },
     prazo: {
-      k: ['prazo', 'tempo', 'quanto tempo', 'demora', 'entrega', 'quando fica pronto'],
+      k: ['prazo', 'quanto tempo', 'demora', 'entrega', 'quando fica pronto'],
       r: 'Depende do tamanho: uma automação simples sai em poucos dias; um bot com painel e integrações costuma levar de 2 a 6 semanas. Sempre com uma etapa de teste antes de ir para o ar.',
       s: ['Preço', 'Contato']
     },
@@ -393,9 +487,9 @@ document.querySelectorAll('[data-year]').forEach((node) => {
       s: ['Contato', 'Prazo']
     },
     contato: {
-      k: ['contato', 'falar', 'reuniao', 'reunião', 'contratar', 'linkedin', 'conversar', 'humano', 'pessoa'],
+      k: ['contato', 'reuniao', 'reunião', 'contratar', 'linkedin', 'conversar', 'humano', 'pessoa', 'vaga', 'entrevista'],
       r: 'É só chamar o Evandro no LinkedIn, ele responde rápido 😉',
-      s: ['Exemplos reais', 'Experiência'],
+      s: ['Projetos', 'Experiência'],
       link: { t: 'Falar com o Evandro no LinkedIn', u: LINKEDIN }
     },
     obrigado: {
@@ -407,10 +501,13 @@ document.querySelectorAll('[data-year]').forEach((node) => {
 
   // Sugestões que têm nome diferente do assunto.
   const chips = {
-    'Bot de WhatsApp': 'bot', 'Exemplos reais': 'exemplos', 'O que é o Geralt?': 'geralt', 'Ver o cérebro': 'cerebro',
-    'Ver os robôs': 'robos', 'Financiamento': 'financiamento', 'Saúde / UBS': 'saude', 'Tem painel?': 'painel',
-    'Site': 'site', 'Prazo': 'prazo', 'Preço': 'preco', 'Contato': 'contato', 'Experiência': 'experiencia',
-    'O que é a BSPA?': 'bspa'
+    'Bot de WhatsApp': 'bot', 'Projetos': 'projetos', 'Exemplos reais': 'projetos', 'O que é o Geralt?': 'geralt',
+    'Como funcionam os robôs?': 'robos', 'Como funciona o cérebro?': 'cerebro', 'Mostra algum dado de conversa?': 'privacidade',
+    'Quanto código tem?': 'tamanho', 'O que é a BSPA?': 'bspa', 'Como é o método 08?': 'bspa08', 'Guiado ou autônomo?': 'categorias',
+    'Tem ferramenta?': 'bspaferramenta', 'O que é a Selene?': 'selene', 'Como instalo a Selene?': 'seleneinstalar',
+    'Ver demonstração': 'demo', 'Voz': 'voz', 'IA local': 'ialocal', 'Automação com n8n': 'n8n', 'Análise de dados': 'dados',
+    'Bancos de dados': 'bancos', 'Financiamento': 'financiamento', 'Saúde / UBS': 'saude', 'Tem painel?': 'painel',
+    'Site': 'site', 'Prazo': 'prazo', 'Preço': 'preco', 'Contato': 'contato', 'Experiência': 'experiencia'
   };
 
   const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -442,10 +539,9 @@ document.querySelectorAll('[data-year]').forEach((node) => {
     if (link) {
       const a = document.createElement('a');
       a.href = link.u;
-      a.target = '_blank';
-      a.rel = 'noreferrer';
+      if (!link.u.startsWith('#')) { a.target = '_blank'; a.rel = 'noreferrer'; }
       a.className = 'chat-link';
-      a.textContent = `${link.t} ↗`;
+      a.textContent = link.u.startsWith('#') ? `${link.t} ↓` : `${link.t} ↗`;
       el.appendChild(a);
     }
     const time = document.createElement('time');
@@ -476,12 +572,12 @@ document.querySelectorAll('[data-year]').forEach((node) => {
     typing.innerHTML = '<span></span><span></span><span></span>';
     body.appendChild(typing);
     scroll();
-    const reply = t ? t.r : 'Essa eu não sei responder por aqui 😅 Nesta demonstração eu falo de bots, painéis, sites, apps, IA, os projetos do Evandro, prazo e contato. Escolhe uma das opções abaixo ou chama ele no LinkedIn.';
+    const reply = t ? t.r : 'Essa eu ainda não sei responder 😅 Eu falo dos projetos do Evandro (Geralt, robôs, cérebro, BSPA, Selene, bots e painéis), da experiência dele, de prazo e de contato. Escolhe uma opção abaixo ou chama ele no LinkedIn.';
     const delay = Math.min(1900, 600 + reply.length * 6);
     setTimeout(() => {
       typing.remove();
       add(reply, 'bot', t && t.link);
-      setChips(t ? t.s : ['Bot de WhatsApp', 'Exemplos reais', 'Contato']);
+      setChips(t ? t.s : ['Projetos', 'O que é o Geralt?', 'Contato']);
     }, delay);
   };
 
@@ -494,7 +590,7 @@ document.querySelectorAll('[data-year]').forEach((node) => {
   }
 
   form.addEventListener('submit', (e) => { e.preventDefault(); send(input.value); });
-  setChips(['Bot de WhatsApp', 'O que é o Geralt?', 'Experiência']);
+  setChips(['O que é o Geralt?', 'O que é a BSPA?', 'O que é a Selene?']);
 })();
 
 // ===== compartilhar =====

@@ -350,7 +350,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     tamanho: {
       k: ['quanto codigo', 'quanto código', 'linhas', 'tamanho', 'modulos', 'módulos', 'testes'],
-      r: 'O Geralt tem cerca de 150 mil linhas, 154 módulos e mais de 180 testes automáticos. Ainda tem um agente fiscal que acompanha o Geralt ao vivo, encontra falhas e sugere a correção.',
+      r: 'O projeto do Geralt tem cerca de 84 mil linhas de código, mais de 300 arquivos Python e cerca de 1.500 testes automáticos. Nisso entra o agente fiscal que acompanha o Geralt ao vivo, encontra falhas e sugere a correção.',
       s: ['Como funcionam os robôs?', 'O que é a BSPA?', 'Contato']
     },
     bspa: {

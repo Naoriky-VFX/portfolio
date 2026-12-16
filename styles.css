@@ -761,3 +761,11 @@ main > .brand-section:first-child { border-bottom: 0; box-shadow: none; }
 .live-card .text-link { margin-top: 4px; }
 @media (max-width: 900px) { .live-grid { grid-template-columns: 1fr; } .live-demo { margin-top: 64px; } }
 
+
+/* 16/12: BSPA e Selene do mesmo tamanho */
+.highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.highlight-card { display: flex; flex-direction: column; }
+.highlight-img img { aspect-ratio: 16 / 9; object-fit: cover; object-position: top center; }
+.highlight-body { display: flex; flex-direction: column; flex: 1; }
+.highlight-body .highlight-links { margin-top: auto; }
+@media (max-width: 900px) { .highlight-grid { grid-template-columns: 1fr; } }

@@ -322,7 +322,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     projetos: {
       k: ['exemplo', 'exemplos', 'case', 'cases', 'ja fez', 'já fez', 'portfolio', 'projetos', 'projeto', 'trabalhos', 'o que ele fez', 'o que voce faz', 'o que você faz'],
-      r: 'Os principais: o Geralt, agente de IA para grupos com robôs e cérebro ao vivo; a BSPA, metodologia para equipes de agentes de IA; a Selene, agente de programação no VS Code; o atendente de UBS ligado ao e-SUS; o assistente de financiamento imobiliário; a Tifa (eu!); e o Horadrins, site de builds de Diablo 4 que se atualiza sozinho.',
+      r: 'Os principais: o Geralt, agente de IA para grupos com robôs e cérebro ao vivo; a BSPA, metodologia para equipes de agentes de IA; a Selene, agente de programação no VS Code; o atendente de UBS ligado ao e-SUS; o assistente de financiamento imobiliário; e a Tifa (eu!).',
       s: ['O que é o Geralt?', 'O que é a BSPA?', 'O que é a Selene?']
     },
     geralt: {
@@ -333,13 +333,13 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     robos: {
       k: ['robo', 'robô', 'robos', 'robôs', 'robozinho', 'robozinhos', 'escritorio', 'escritório', 'como funcionam os robos', 'ver os robos'],
-      r: 'Cada robô é uma etapa do pensamento do Geralt, e eles trabalham em sequência a cada mensagem. A Percepção recebe a mensagem e a Interpretação entende o que foi dito. Juízes decidem se vale responder e conferem o clima. A Memória lembra de cada pessoa e a Pesquisa busca o que falta. A Geração escreve, um Revisor confere e a Fala responde em texto ou voz. À noite, um robô de Reflexão revisa o dia e aprende. No escritório você vê quem está trabalhando, quem está de folga e até os robôs jogando entre uma mensagem e outra.',
+      r: 'Cada robô é uma etapa do pensamento do agente, e eles trabalham em sequência a cada mensagem. A Percepção recebe a mensagem e a Interpretação entende o que foi dito. Juízes decidem se vale responder e conferem o clima. A Memória lembra de cada pessoa e a Pesquisa busca o que falta. A Geração escreve, um Revisor confere e a Fala responde em texto ou voz. À noite, um robô de Reflexão revisa o dia e aprende. No escritório você vê quem está trabalhando, quem está de folga e até os robôs jogando entre uma mensagem e outra.',
       s: ['Como funciona o cérebro?', 'Mostra algum dado de conversa?', 'O que é o Geralt?'],
       link: { t: 'Abrir os robôs ao vivo', u: ROBOS }
     },
     cerebro: {
       k: ['cerebro', 'cérebro', 'ilustracao', 'ilustração', '3d', 'camadas', 'como funciona o cerebro', 'ver o cerebro'],
-      r: 'O cérebro é o mapa neural do Geralt em 3D. Cada ponto numerado é uma camada do agente: entrada de áudio, compreensão, memória, pesquisa, juiz, geração de linguagem, voz, agenda e outras. Quando uma camada trabalha, o ponto dela acende e as ligações mostram o caminho que a mensagem fez. Dá para girar, aproximar e ver em tela cheia, e a legenda ao lado diz o que cada número faz.',
+      r: 'O cérebro é o mapa neural do agente em 3D. Cada ponto numerado é uma camada do agente: entrada de áudio, compreensão, memória, pesquisa, juiz, geração de linguagem, voz, agenda e outras. Quando uma camada trabalha, o ponto dela acende e as ligações mostram o caminho que a mensagem fez. Dá para girar, aproximar e ver em tela cheia, e a legenda ao lado diz o que cada número faz.',
       s: ['Como funcionam os robôs?', 'Mostra algum dado de conversa?', 'O que é a BSPA?'],
       link: { t: 'Abrir o cérebro ao vivo', u: CEREBRO }
     },
@@ -390,7 +390,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     tifa: {
       k: ['tifa', 'quem e voce', 'quem é você', 'memoria viva', 'memória viva'],
-      r: 'Eu sou a Tifa! No projeto de verdade, sou um agente de conversa para grupos que aprende sozinho sobre as pessoas: guardo o que descubro num grafo de fatos, calculo quando vale comentar uma notícia ou puxar assunto e falo por voz. Sou a evolução direta do Geralt. Aqui no portfólio, eu respondo sobre os projetos do Evandro.',
+      r: 'Eu sou a Tifa! No projeto de verdade, sou um agente de conversa para grupos que aprende sozinho sobre as pessoas: guardo o que descubro num grafo de fatos, calculo quando vale comentar uma notícia ou puxar assunto e falo por voz. Fui feita na mesma base dos outros bots. Aqui no portfólio, eu respondo sobre os projetos do Evandro.',
       s: ['O que é o Geralt?', 'Projetos', 'Contato']
     },
     bot: {
@@ -400,7 +400,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     demo: {
       k: ['demonstracao', 'demonstração', 'video', 'vídeo', 'luna', 'ver funcionando', 'ao vivo', 'ver demonstracao'],
-      r: 'Aqui mesmo na página, na seção de destaques, tem três vídeos: os robôs do Geralt trabalhando, o cérebro girando e a Luna, uma atendente de clínica que responde por voz, lê exame em PDF, entende a foto de um pedido médico, marca dois horários e confirma o Pix. A Luna é uma demonstração ilustrativa, mas usa o mesmo motor dos bots reais.',
+      r: 'Aqui mesmo na página, na seção de destaques, tem três vídeos: os robôs de um agente trabalhando, o cérebro girando e a Luna, uma atendente de clínica que responde por voz, lê exame em PDF, entende a foto de um pedido médico, marca dois horários e confirma o Pix. A Luna é uma demonstração ilustrativa, mas usa o mesmo motor dos bots reais.',
       s: ['Como funcionam os robôs?', 'Bot de WhatsApp', 'Contato'],
       link: { t: 'Ir para os vídeos', u: '#ao-vivo' }
     },
@@ -449,11 +449,11 @@ const GH = 'https://github.com/Naoriky-VFX';
       r: 'O Evandro trabalha com IA na nuvem e com IA local, e coordena equipes de agentes de código com a metodologia dele, a BSPA. Nos bots, a IA tem memória, ferramentas, pesquisa com data e juízes que conferem a resposta antes de enviar.',
       s: ['O que é a BSPA?', 'IA local', 'O que é o Geralt?']
     },
-    horadrins: {
-      k: ['horadrins', 'horadrim', 'diablo', 'diablo 4', 'builds', 'jogo', 'game'],
-      r: 'O Horadrins é um site de builds de Diablo 4 que se atualiza sozinho: o Geralt pesquisa as novidades, monta as páginas e publica no GitHub, sem ninguém mexer. Também tem o Horadric Archive, uma calculadora de builds completa, em português e inglês.',
-      s: ['O que é o Geralt?', 'Projetos', 'Contato'],
-      link: { t: 'Ver no GitHub', u: GH }
+    observabilidade: {
+      k: ['neural analytics', 'observabilidade de agentes', 'observabilidade',  'monitoramento', 'monitorar', 'diagnostico', 'diagnóstico', 'analytics', 'como acompanha os bots', 'erro do bot'],
+      r: 'O Neural Analytics é o sistema de observabilidade que o Evandro criou para os bots dele. Ele acompanha em tempo real cada etapa do raciocínio do agente (o que entendeu, o que lembrou, o que pesquisou e por que respondeu daquele jeito) e mostra onde e por que um bot errou. Serve para qualquer bot da casa: atendimento, grupo ou clínica.',
+      s: ['Como funcionam os robôs?', 'Tem painel?', 'Contato'],
+      link: { t: 'Ver os agentes ao vivo', u: '#ao-vivo' }
     },
     site: {
       k: ['site', 'website', 'landing', 'pagina', 'página', 'loja', 'sistema web'],
@@ -467,7 +467,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     },
     github: {
       k: ['github', 'codigo aberto', 'código aberto', 'open source', 'repositorio', 'repositório'],
-      r: 'No GitHub estão a BSPA, a Selene, o Horadrins e o portfólio, todos abertos. Os bots de clientes ficam com o código privado.',
+      r: 'No GitHub estão a BSPA, a Selene e o portfólio, todos abertos. Os bots de clientes ficam com o código privado.',
       s: ['O que é a BSPA?', 'O que é a Selene?', 'Contato'],
       link: { t: 'Abrir o GitHub do Evandro', u: GH }
     },
@@ -506,7 +506,7 @@ const GH = 'https://github.com/Naoriky-VFX';
     'Quanto código tem?': 'tamanho', 'O que é a BSPA?': 'bspa', 'Como é o método 08?': 'bspa08', 'Guiado ou autônomo?': 'categorias',
     'Tem ferramenta?': 'bspaferramenta', 'O que é a Selene?': 'selene', 'Como instalo a Selene?': 'seleneinstalar',
     'Ver demonstração': 'demo', 'Voz': 'voz', 'IA local': 'ialocal', 'Automação com n8n': 'n8n', 'Análise de dados': 'dados',
-    'Bancos de dados': 'bancos', 'Financiamento': 'financiamento', 'Saúde / UBS': 'saude', 'Tem painel?': 'painel',
+    'Bancos de dados': 'bancos', 'Neural Analytics': 'observabilidade', 'Financiamento': 'financiamento', 'Saúde / UBS': 'saude', 'Tem painel?': 'painel',
     'Site': 'site', 'Prazo': 'prazo', 'Preço': 'preco', 'Contato': 'contato', 'Experiência': 'experiencia'
   };
 

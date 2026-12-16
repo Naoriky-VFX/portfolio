@@ -3,3 +3,6 @@ v*.png
 preview-*.png
 chat-*.png
 *.bak
+
+# curriculo (tem telefone e e-mail; nao publicar)
+curriculo/

@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=15" />
+    <link rel="stylesheet" href="styles.css?v=16" />
   </head>
   <body>
     <canvas class="bg-canvas" id="bg-canvas" aria-hidden="true"></canvas>
@@ -327,7 +327,7 @@
 
       <footer class="site-footer section-pad">
         <div class="footer-top"><p>Sistemas que seguem<br /><em>funcionando sozinhos.</em></p></div>
-        <div class="footer-bottom"><span>2026 &middot; Evandro Tavares</span><div class="footer-links"><a href="https://github.com/Naoriky-VFX" target="_blank" rel="noreferrer">GitHub <span>&#8599;</span></a><a href="https://www.linkedin.com/in/evandro-tavares-154679330/" target="_blank" rel="noreferrer">LinkedIn <span>&#8599;</span></a><a href="#contato">Contato <span>&#8599;</span></a></div><span class="footer-back">Feito com método <span>&#8599;</span></span></div>
+        <div class="footer-bottom"><span>2026 &middot; Evandro Tavares</span><div class="footer-links"><a href="https://github.com/Naoriky-VFX" target="_blank" rel="noreferrer">GitHub <span>&#8599;</span></a><a href="https://www.linkedin.com/in/evandro-tavares-154679330/" target="_blank" rel="noreferrer">LinkedIn <span>&#8599;</span></a><a href="#contato">Contato <span>&#8599;</span></a><a href="#" id="cookie-reopen">Cookies</a></div><span class="footer-back">Feito com método <span>&#8599;</span></span></div>
       </footer>
     </div>
     <button class="share-btn" id="share-btn" type="button" aria-label="Compartilhar este portfólio">
@@ -351,6 +351,10 @@
         <p class="share-toast-inline" id="share-feedback" aria-live="polite"></p>
       </div>
     </div>
-    <script src="script.js?v=19"></script>
+    <div class="cookie-bar" id="cookie-bar" role="region" aria-label="Aviso de cookies" hidden>
+      <p>Posso contar as visitas com o Google Analytics? Ele usa cookies, só para estatística. Nada é vendido.</p>
+      <div class="cookie-actions"><button type="button" class="cookie-no" data-consent="no">Recusar</button><button type="button" class="cookie-yes" data-consent="yes">Aceitar</button></div>
+    </div>
+    <script src="script.js?v=20"></script>
   </body>
 </html>

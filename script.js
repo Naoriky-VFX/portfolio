@@ -668,3 +668,30 @@ const GH = 'https://github.com/Naoriky-VFX';
 if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('.live-card video[autoplay]').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', ''); });
 }
+
+// Google Analytics só depois do "Aceitar" (LGPD)
+(function () {
+  var TAG = 'GTM-PKP4CPXN', KEY = 'cookie-consent';
+  var bar = document.getElementById('cookie-bar');
+  function ler() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function gravar(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function carregarGA() {
+    if (window.__gaOn) return; window.__gaOn = true;
+    var s = document.createElement('script'); s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + TAG;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+  }
+  var escolha = ler();
+  if (escolha === 'yes') carregarGA();
+  else if (!escolha && bar) bar.hidden = false;
+  if (bar) bar.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]'); if (!b) return;
+    gravar(b.dataset.consent); bar.hidden = true;
+    if (b.dataset.consent === 'yes') carregarGA();
+  });
+  var reabrir = document.getElementById('cookie-reopen');
+  if (reabrir && bar) reabrir.addEventListener('click', function (e) { e.preventDefault(); bar.hidden = false; });
+})();

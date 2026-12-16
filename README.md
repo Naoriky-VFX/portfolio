@@ -17,7 +17,7 @@
 
 ## O que tem no site
 
-- **Carreira:** mais de 14 anos programando, de Java e PHP a sistemas com inteligência artificial.
+- **Carreira:** mais de 20 anos programando, de Java e PHP a sistemas com inteligência artificial.
 - **Capacidades:** agentes de IA, bots de WhatsApp com painel, dashboards, SaaS, APIs e automações.
 - **Projetos:** os sistemas que estão em produção, com o que cada um resolve.
 - **Processo:** como um projeto sai da primeira conversa e chega rodando.

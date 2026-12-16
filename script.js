@@ -379,7 +379,7 @@ document.querySelectorAll('[data-year]').forEach((node) => {
     },
     experiencia: {
       k: ['experiencia', 'experiência', 'anos', 'senior', 'sênior', 'quem e', 'quem é', 'evandro', 'curriculo', 'currículo', 'java', 'php', 'linguagem', 'linguagens', 'stack'],
-      r: 'São mais de 14 anos de desenvolvimento. Começou com Java em servidores de jogo online (L2J), passou por toda a família PHP, MySQL, SQL e front-end, e hoje trabalha com Python, Node, Kotlin e IA aplicada. É full stack de ponta a ponta.',
+      r: 'São mais de 20 anos de desenvolvimento. Começou com Java em servidores de jogo online (L2J), passou por toda a família PHP, MySQL, SQL e front-end, e hoje trabalha com Python, Node, Kotlin e IA aplicada. É full stack de ponta a ponta.',
       s: ['Exemplos reais', 'O que é a BSPA?', 'Contato']
     },
     prazo: {

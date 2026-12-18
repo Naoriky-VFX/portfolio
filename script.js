@@ -354,26 +354,26 @@ const GH = 'https://github.com/Naoriky-VFX';
       s: ['Como funcionam os robôs?', 'O que é a BSPA?', 'Contato']
     },
     bspa: {
-      k: ['bspa', 'familia bspa', 'família bspa', 'metodologia', 'metodo', 'método', 'como trabalha', 'processo'],
-      r: 'A Família BSPA é a metodologia que o Evandro criou para construir software com agentes de IA. São oito métodos: do agente sozinho, para trabalhos pequenos, até três IAs diferentes trabalhando juntas. Você escolhe o tipo de projeto (são 40) e o tamanho, e ela indica o método. Sempre tem especificação antes do código, testes obrigatórios e revisão final antes da entrega. É código aberto, em português e inglês.',
-      s: ['Como é o método 08?', 'Guiado ou autônomo?', 'Tem ferramenta?'],
+      k: ['bspa', 'familia bspa', 'família bspa', 'metodologia bspa', 'metodologia', 'metodo', 'método', 'como trabalha', 'processo'],
+      r: 'A Metodologia BSPA é a que o Evandro criou para construir software com agentes de IA. São 12 metodologias: do agente sozinho, para trabalhos pequenos, até quatro IAs de empresas diferentes trabalhando juntas (Claude, Codex, Antigravity e OpenCode). Você escolhe o tipo e o tamanho do projeto e ela indica a metodologia. Sempre tem especificação antes do código, testes obrigatórios e revisão final antes da entrega. É código aberto, em português e inglês.',
+      s: ['Como as IAs trabalham juntas?', 'Guiado ou autônomo?', 'Tem ferramenta?'],
       link: { t: 'Ver a BSPA no GitHub', u: BSPA }
     },
     bspa08: {
-      k: ['08', 'metodo 08', 'método 08', 'tres equipes', 'três equipes', 'codex', 'antigravity', 'multi ia', 'varias ias', 'várias ias'],
-      r: 'No método 08, o Claude Code com Opus é o líder: divide o projeto e entrega cada parte a uma equipe. São três equipes, Claude, Codex e Antigravity, e cada coordenador abre até dois subagentes. Cada equipe testa a própria parte, o Claude junta tudo e roda o teste de integração. No fim o Opus faz a revisão do projeto inteiro antes de entregar.',
+      k: ['08', 'metodo 08', 'método 08', '12', 'tres equipes', 'três equipes', 'quatro ias', 'codex', 'antigravity', 'opencode', 'trabalham juntas', 'multi ia', 'varias ias', 'várias ias'],
+      r: 'Nas metodologias com várias IAs, o Claude Code com Opus é o líder: divide o projeto e entrega cada parte a uma equipe. Na 08 são Claude, Codex e Antigravity; na 12, Claude, Antigravity e OpenCode (que pode rodar com modelo grátis). Cada coordenador pode abrir os próprios subagentes. Antes de começar, um teste de prontidão confere se cada IA está respondendo. Cada equipe testa a própria parte, o Claude junta tudo e roda o teste de integração. No fim o Opus faz a revisão do projeto inteiro antes de entregar.',
       s: ['Guiado ou autônomo?', 'Tem ferramenta?', 'O que é a Selene?'],
       link: { t: 'Ver a BSPA no GitHub', u: BSPA }
     },
     categorias: {
       k: ['guiado', 'autonomo', 'autônomo', 'economia', 'categoria', 'categorias', 'cota', 'guiado ou autonomo'],
-      r: 'Cada método roda em quatro jeitos. No Guiado, você aprova o plano antes. No Guiado Economia é igual, gastando menos cota. No Autônomo, você descreve o objetivo e volta com o projeto pronto. O Autônomo Economia usa menos agentes ao mesmo tempo. Nos autônomos, a IA não para para pedir chave de API: deixa um lugar marcado, testa com simulação e no fim entrega a lista do que falta.',
-      s: ['Como é o método 08?', 'Tem ferramenta?', 'Contato']
+      r: 'Cada metodologia roda em quatro jeitos. No Guiado, você aprova o plano antes. No Guiado Economia é igual, gastando menos cota. No Autônomo, você descreve o objetivo e volta com o projeto pronto. O Autônomo Economia usa menos agentes ao mesmo tempo. Nos autônomos, a IA não para para pedir chave de API: deixa um lugar marcado, testa com simulação e no fim entrega a lista do que falta.',
+      s: ['Como as IAs trabalham juntas?', 'Tem ferramenta?', 'Contato']
     },
     bspaferramenta: {
       k: ['ferramenta', 'terminal', 'bspa py', 'seletor', 'manual', 'pdf do bspa', 'tem ferramenta'],
-      r: 'Tem. A BSPA vem com um seletor visual: você escolhe o tipo e o tamanho do projeto e ele indica o método. Tem também uma ferramenta de terminal em Python que sugere o método, confere o checkpoint de projetos longos, resume logs escondendo senhas e testa se o Codex e o Antigravity estão respondendo. E um manual em PDF.',
-      s: ['Como é o método 08?', 'O que é a Selene?', 'Contato'],
+      r: 'Tem. A BSPA vem com um seletor visual: você escolhe o tipo e o tamanho do projeto e ele indica a metodologia. Tem também uma ferramenta de terminal em Python que sugere a metodologia, confere o checkpoint de projetos longos, resume logs escondendo senhas e testa se o Codex, o Antigravity e o OpenCode estão respondendo. E um manual em PDF, em português e inglês.',
+      s: ['Como as IAs trabalham juntas?', 'O que é a Selene?', 'Contato'],
       link: { t: 'Baixar no GitHub', u: BSPA }
     },
     selene: {
@@ -503,7 +503,7 @@ const GH = 'https://github.com/Naoriky-VFX';
   const chips = {
     'Bot de WhatsApp': 'bot', 'Projetos': 'projetos', 'Exemplos reais': 'projetos', 'O que é o Geralt?': 'geralt',
     'Como funcionam os robôs?': 'robos', 'Como funciona o cérebro?': 'cerebro', 'Mostra algum dado de conversa?': 'privacidade',
-    'Quanto código tem?': 'tamanho', 'O que é a BSPA?': 'bspa', 'Como é o método 08?': 'bspa08', 'Guiado ou autônomo?': 'categorias',
+    'Quanto código tem?': 'tamanho', 'O que é a BSPA?': 'bspa', 'Como as IAs trabalham juntas?': 'bspa08', 'Guiado ou autônomo?': 'categorias',
     'Tem ferramenta?': 'bspaferramenta', 'O que é a Selene?': 'selene', 'Como instalo a Selene?': 'seleneinstalar',
     'Ver demonstração': 'demo', 'Voz': 'voz', 'IA local': 'ialocal', 'Automação com n8n': 'n8n', 'Análise de dados': 'dados',
     'Bancos de dados': 'bancos', 'Neural Analytics': 'observabilidade', 'Financiamento': 'financiamento', 'Saúde / UBS': 'saude', 'Tem painel?': 'painel',
